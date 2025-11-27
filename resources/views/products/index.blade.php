@@ -7,7 +7,7 @@
     
 </head>
 <body>
-    <h1>DATA PRODUK</h1>
+    <h1>DATA BARANG</h1>
     <a href="{{ route('products.create') }}"> Tambah Produk</a>
     <table border="1">
         <tr>
